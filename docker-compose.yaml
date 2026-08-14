@@ -1,0 +1,8 @@
+services:
+  wedding-shop:
+    build: .
+    ports:
+      - "8088:80"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
