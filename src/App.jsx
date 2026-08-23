@@ -121,8 +121,9 @@ export default function App() {
         <section className="instagram-feature" aria-labelledby="instagram-heading">
           <div className="instagram-heading">
             <div>
-              <p className="eyebrow">From our Instagram</p>
-              <h2 id="instagram-heading">A little more <em>inspiration.</em></h2>
+              <p className="eyebrow">Follow along</p>
+              <h2 id="instagram-heading">Details worth <em>sharing.</em></h2>
+              <p className="instagram-copy">Real celebrations, fresh designs, and a closer look at the details we create.</p>
             </div>
             <a href={instagramUrl} target="_blank" rel="noreferrer">
               <span className="instagram-mark"><Icon name="instagram" size={18} /></span>
@@ -133,15 +134,15 @@ export default function App() {
           <div className="instagram-grid">
             <a href={instagramUrl} target="_blank" rel="noreferrer" aria-label="View EverAfter3D on Instagram">
               <img src="/assets/midnight-romance.png" alt="Purple and black wedding table with personalized place cards" />
-              <span><Icon name="instagram" size={18} /></span>
+              <span className="instagram-overlay"><small>Midnight romance</small><Icon name="instagram" size={18} /></span>
             </a>
             <a href={instagramUrl} target="_blank" rel="noreferrer" aria-label="View EverAfter3D on Instagram">
               <img src="/assets/garden-celebration.png" alt="Garden-inspired wedding table with personalized place cards" />
-              <span><Icon name="instagram" size={18} /></span>
+              <span className="instagram-overlay"><small>Garden celebration</small><Icon name="instagram" size={18} /></span>
             </a>
             <a href={instagramUrl} target="_blank" rel="noreferrer" aria-label="View EverAfter3D on Instagram">
               <img src="/assets/candlelit-elegance.png" alt="Candlelit red rose wedding table with personalized place cards" />
-              <span><Icon name="instagram" size={18} /></span>
+              <span className="instagram-overlay"><small>Candlelit elegance</small><Icon name="instagram" size={18} /></span>
             </a>
           </div>
         </section>
